@@ -155,7 +155,7 @@ Backend:
 
 ```bash
 cd backend
-npm start
+node index.js
 ```
 
 Frontend:
